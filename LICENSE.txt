@@ -1,0 +1,9 @@
+MeshacOS - Copyright (c) 2027 Vertex Interactive. All rights reserved.
+
+You may download and use MeshacOS free of charge on your own computers.
+You may not sell it, redistribute modified copies, or present it as your own work.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. USE IT AT YOUR OWN RISK.
+
+Deutsch: Kostenlose Nutzung auf eigenen Rechnern. Kein Verkauf, keine veraenderten
+Kopien weitergeben, nicht als eigenes Werk ausgeben. Nutzung auf eigene Gefahr.
