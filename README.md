@@ -6,7 +6,7 @@
 
 MeshacOS puts a menu bar, a dock and a dynamic island on top of Windows, with live glass, springy animations and its own apps. Windows stays underneath: quit MeshacOS and everything is back to normal.
 
-Current style: **Aurora**. Glacier, Canyon, Ridge, Frost and Meadow are planned for later updates.
+Current style: **Aurora**. Glacier, Canyon, Ridge, Frost and Meadow are planned for later updates, and can be activatet in the Settings later.
 
 ## Features
 
